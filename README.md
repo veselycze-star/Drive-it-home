@@ -1,6 +1,6 @@
 # Drive It Home (working title)
 
-A cozy, slightly retro driving game. Each day you go out on a new road, find a randomly generated car, and drive it home, faults and all.
+A cozy driving game in a world with a slightly retro feel. Each day you go out on a new road, find a randomly generated car, and drive it home, faults and all.
 
 Status: idea stage, nothing built yet.
 
@@ -8,7 +8,7 @@ Status: idea stage, nothing built yet.
 
 - **Device:** Waveshare PocketTerm35 (Raspberry Pi 5, 4 GB, 640x480), steered with the d-pad
 - **Mood:** cozy
-- **Look:** a slightly retro world and retro cars
+- **Setting:** the world and the cars have a slightly retro feel. This is about the aesthetics of the game, not retro or pixel graphics
 - **Code:** written from scratch. Tidewhile was inspiration only; no code or art is taken from it
 
 ## Proposed, not decided
@@ -22,8 +22,9 @@ Status: idea stage, nothing built yet.
 ## Open
 
 - The name
-- The view: behind the car, or from above
-- The engine
+- The view: 2D from above, or 3D with a chase camera. To be decided by trying both on the PocketTerm
+- The engine, which follows from the view
+- The graphics style
 
 ## First step
 
